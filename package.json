@@ -20,7 +20,7 @@
     "workshop:setup": "node scripts/setup-workshop.js"
   },
   "dependencies": {
-    "@azure/functions": "^4.5.0",
+    "@azure/functions": "^4.17.1",
     "axios": "^1.6.0",
     "cheerio": "1.0.0-rc.12",
     "marked": "^12.0.0",
